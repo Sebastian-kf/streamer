@@ -1,18 +1,12 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
-// import TheWelcome from './components/TheWelcome.vue'
+import SideNav from './components/SideNav.vue'
 import VideoBlock from './components/VideoBlock.vue'
 </script>
 
 <template>
-  <header class="w-96">
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="60" height="125" />
-
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
-  </header>
-
+  <div>
+    <SideNav />
+  </div>
   <main>
     <VideoBlock />
   </main>
