@@ -1,11 +1,12 @@
 <script setup>
 import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
+// import TheWelcome from './components/TheWelcome.vue'
+import VideoBlock from './components/VideoBlock.vue'
 </script>
 
 <template>
-  <header>
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
+  <header class="w-96">
+    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="60" height="125" />
 
     <div class="wrapper">
       <HelloWorld msg="You did it!" />
@@ -13,7 +14,7 @@ import TheWelcome from './components/TheWelcome.vue'
   </header>
 
   <main>
-    <TheWelcome />
+    <VideoBlock />
   </main>
 </template>
 
@@ -24,7 +25,7 @@ header {
 
 .logo {
   display: block;
-  margin: 0 auto 2rem;
+  margin: 0 auto 0.5rem;
 }
 
 @media (min-width: 1024px) {
